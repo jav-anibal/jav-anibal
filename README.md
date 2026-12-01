@@ -1,69 +1,43 @@
 # Anibal Solano F.
 
-## Backend Developer | Java · Spring Boot · PostgreSQL · Docker
+## Software Development & IT Systems
 
-Desarrollador orientado a backend, APIs REST, modelado relacional y sistemas con reglas de negocio reales.
+**Técnico Superior en ASIR y DAM** | Desarrollo de aplicaciones, sistemas informáticos y automatización.
+
+Trabajo en proyectos que conectan el desarrollo de software con la infraestructura: APIs REST, bases de datos relacionales, integración de aplicaciones, contenedores y despliegue.
+
+[Portafolio profesional](https://portafolio-a88anibal.vercel.app) · [LinkedIn](https://www.linkedin.com/in/anibal-solano-f/)
+
+## Competencias técnicas
+
+| Área | Tecnologías y conocimientos |
+| --- | --- |
+| Sistemas y soporte IT | Windows, Linux, Active Directory, redes, diagnóstico de incidencias |
+| Backend | Java, Spring Boot, C#, ASP.NET Core, APIs REST |
+| Frontend y móvil | Angular, TypeScript, Flutter |
+| Bases de datos | PostgreSQL, SQL Server, MySQL, JPA/Hibernate, Entity Framework Core |
+| Infraestructura y automatización | Docker, Docker Compose, Git, Bash, PowerShell, Nginx |
+| Calidad de software | JUnit, Mockito, Testcontainers, xUnit, GitHub Actions |
 
 ## Proyectos destacados
 
-### 1. ConectaMesa — Architecture Case Study
-
-Sistema de gestión operativa para hostelería diseñado alrededor de mesas, sesiones, pedidos, cocina y caja.
-
-**Backend:** Java · Spring Boot · JPA/Hibernate · PostgreSQL · Docker
-
-**Trabajo técnico:** arquitectura por capas, modelado de dominio, estados de negocio, consistencia transaccional y escenarios concurrentes.
-
-[Ver ConectaMesa Showcase](https://github.com/jav-anibal/conectamesa-showcase)
-
-### 2. Quiz Backend — Spring Boot REST API
-
-Backend público y ejecutable para comprobar directamente mi forma de trabajar con Spring.
-
-**Stack:** Java 21 · Spring Boot · PostgreSQL · JPA/Hibernate · Docker Compose · JUnit 5 · Mockito · Testcontainers
-
-[Ver código](https://github.com/jav-anibal/quiz-backend-springboot)
-
-### 3. ERP Concesionario — JPA / Hibernate
-
-Proyecto centrado en persistencia relacional y modelado de dominio.
-
-**Trabajo técnico:** relaciones 1:N, N:M y 1:1, EntityManager, JPQL y transacciones.
-
-[Ver repositorio](https://github.com/jav-anibal/hibernate-jpa-erp-concesionario)
-
-### 4. AniVero — SaaS Architecture Showcase
-
-Caso de estudio de una plataforma SaaS multi-tenant para hostelería.
-
-**Áreas:** PostgreSQL · seguridad multi-tenant · pagos · arquitectura SaaS.
-
-[Ver showcase](https://github.com/jav-anibal/anivero-showcase)
-
-## Stack principal
-
-| Backend | Bases de datos | Infraestructura | Complementario |
-| --- | --- | --- | --- |
-| Java | PostgreSQL | Docker | Flutter |
-| Spring Boot | MySQL | Docker Compose | REST |
-| JPA / Hibernate | SQL | Linux | Git |
-| JUnit / Mockito | | Testcontainers | |
+| Proyecto | Descripción técnica | Acceso |
+| --- | --- | --- |
+| **ConectaMesa** | Sistema de gestión operativa para hostelería. Java, Spring Boot, Flutter, PostgreSQL y Docker. Modelado de dominio, pedidos y consistencia transaccional. | [Caso técnico](https://github.com/jav-anibal/conectamesa-showcase) |
+| **Game of Drones** | Aplicación full stack con C#, ASP.NET Core, Angular, Entity Framework Core, SQLite y pruebas con xUnit. | [Demo](https://games-of-drones.vercel.app) |
+| **AniVero** | Plataforma SaaS multi-tenant. Next.js, PostgreSQL y Supabase. Control de acceso y gestión de contenidos. | [Caso técnico](https://github.com/jav-anibal/anivero-showcase) |
+| **TimerTracker** | API REST con Java, Spring Boot, Spring Security, PostgreSQL, pruebas automatizadas y CI. | [Código](https://github.com/jav-anibal/timer-tracker-backend-api) |
+| **Java Quiz API** | API REST con arquitectura por capas, validación, OpenAPI y pruebas de integración con Testcontainers. | [Código](https://github.com/jav-anibal/java-quiz-api) |
 
 ## Experiencia aplicada
 
-He trabajado también en la evolución de software de gestión de costes agrícolas, con Python, PyQt6, PostgreSQL, SQL Server, automatización e integración de fuentes de datos.
+He participado en la evolución de software de gestión de costes agrícolas mediante Python, PyQt6, PostgreSQL y SQL Server, con tareas de automatización e integración de fuentes de datos.
 
-## Actualmente enfocado en
+## Formación
 
-- Backend Java / Spring Boot
-- APIs REST
-- PostgreSQL y modelado relacional
-- Testing automatizado
-- Docker
-- arquitectura de aplicaciones
+- Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR).
+- Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM).
 
 ## Contacto
 
-- LinkedIn: https://www.linkedin.com/in/anibal-solano-f/
-- GitHub: https://github.com/jav-anibal
-- Email: a88anibal@gmail.com
+[Portafolio profesional](https://portafolio-a88anibal.vercel.app) · [LinkedIn](https://www.linkedin.com/in/anibal-solano-f/) · [Email](mailto:a88anibal@gmail.com)
